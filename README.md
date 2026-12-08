@@ -3,21 +3,20 @@
 A Python desktop application built with Tkinter to record, validate, search, update, and calculate student module grades from CSV data using standardized assessment weightings.
 
 ## Screenshots
-
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](main-menu.png.png)
 
 ### Capture Student Marks
-![Capture Student Marks](screenshots/capture-marks.png)
+![Capture Student Marks](capture-marks.png.png)
 
 ### View & Delete Records
-![View and Delete Records](screenshots/view-delete.png)
+![View and Delete Records](view-delete.png.png)
 
 ### Search & Update Marks
-![Search and Update Marks](screenshots/search-update.png)
+![Search and Update Marks](search-update.png.png)
 
 ### Confirmation of updated record
-![Confirmation of updated record](screenshots/updated-record-confirmation.png)
+![Confirmation of updated record](updated-record-confirmation.png.png)
 
 ## Features
 
