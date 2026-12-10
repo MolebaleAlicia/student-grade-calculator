@@ -4,19 +4,19 @@ A Python desktop application built with Tkinter to record, validate, search, upd
 
 ## Screenshots
 ### Main Menu
-![Main Menu](main-menu.png.png)
+![Main Menu](Iamges/main-menu.png)
 
 ### Capture Student Marks
-![Capture Student Marks](capture-marks.png.png)
+![Capture Student Marks](Images/capture-marks.png)
 
 ### View & Delete Records
-![View and Delete Records](view-delete.png.png)
+![View and Delete Records](Images/view-delete.png)
 
 ### Search & Update Marks
-![Search and Update Marks](search-update.png.png)
+![Search and Update Marks](Images/search-update.png)
 
 ### Confirmation of updated record
-![Confirmation of updated record](updated-record-confirmation.png.png)
+![Confirmation of updated record](Images/updated-record-confirmation.png)
 
 ## Features
 
