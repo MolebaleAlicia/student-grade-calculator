@@ -4,7 +4,7 @@ A Python desktop application built with Tkinter to record, validate, search, upd
 
 ## Screenshots
 ### Main Menu
-![Main Menu](Imges/main-menu.png)
+![Main Menu](Images/main-menu.png)
 
 ### Capture Student Marks
 ![Capture Student Marks](Images/capture-marks.png)
