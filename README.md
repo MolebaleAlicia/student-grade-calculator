@@ -24,4 +24,4 @@ A Python desktop application built with Tkinter to record, validate, search, upd
 * **Weighted Grade Calculation:** Computes overall student grades using Quiz (10%), Project (20%), Final Exam (50%), and Practical (20%) weightings.
 * **Interactive Desktop GUI:** Provides screens to capture marks, view/delete records, and search/update student scores.
 * **Missing Data Handling:** Safely handles incomplete or missing marks without crashing.
-* **Automated Unit Testing:** Includes `unittest` test cases covering normal calculations, missing values, and invalid inputs[cite: 3, 4, 5, 6, 7, 8].
+* **Automated Unit Testing:** Includes `unittest` test cases covering normal calculations, missing values, and invalid inputs.
